@@ -62,10 +62,11 @@
       
     </section>
     <section>
-      <h2>5. 利用状況の分析（Google Analytics for Firebase）</h2>
+      <h2>5. 利用状況の分析とクラッシュの記録（Firebase）</h2>
       <p>本アプリは、より遊びやすいゲームにするために、Google LLC が提供する「Google Analytics for Firebase」を使って利用状況を分析しています。Google Analytics for Firebase は、次のような情報を集めます。運営者は、個人を特定できない形で集計された結果だけを見ます。</p>
       <ul><li>ゲームの遊び方の記録（周回の開始と結果、到達した章、戦闘の結果、倒したボス、練習を終えたか、リワード広告を見てもらったお礼、陰陽師の購入など）</li><li>アプリごとに自動で作られる識別子（アプリインスタンスID）。利用者の名前やメールアドレスとは結び付きません</li><li>端末の機種、OS、言語、アプリのバージョンなどの情報</li><li>IPアドレスから推測されるおおまかな地域</li></ul>
       <p>Google Analytics for Firebase は Google AdMob（第3項）と連携しており、分析の結果が、Google AdMob での広告配信の改善にも利用されることがあります（トラッキングを許可していない場合の扱いは、第4項のとおりです）。</p>
+      <p>また、不具合を直すために、Google LLC が提供する「Firebase Crashlytics」を使っています。アプリが異常終了したときに、そのときの状況（端末の機種、OS、アプリのバージョン、異常終了した箇所、直前のゲームの操作の記録など）を送ります。広告のためには使わず、利用者の名前やメールアドレスとは結び付きません。</p>
       <ul class="links"><li><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase のプライバシーとセキュリティ</a></li><li><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li><li><a href="https://policies.google.com/privacy" rel="noopener">Google プライバシーポリシー</a></li></ul>
     </section>
     <section>
